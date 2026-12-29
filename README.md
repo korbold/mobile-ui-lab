@@ -1,13 +1,13 @@
 # Mobile UI Lab
 
-Eye-catching mobile UIs with **micro-animations**, built across frameworks — Flutter, React Native, and soon SwiftUI and Jetpack Compose.
+Eye-catching mobile UIs with **micro-animations**, built across frameworks — Flutter, React Native, SwiftUI, and soon Jetpack Compose.
 
 Every app runs on autopilot (it taps and types by itself) so it can be recorded straight from the simulator.
 
-| [Zippy — Delivery](flutter/zippy-delivery) | [Nova — Fintech Wallet](react-native/nova-wallet) |
-| :---: | :---: |
-| <img src="flutter/zippy-delivery/demo.gif" width="260" alt="Zippy delivery app demo" /> | <img src="react-native/nova-wallet/demo.gif" width="260" alt="Nova fintech wallet demo" /> |
-| **Flutter** · CustomPainter, Hero, zero packages | **React Native** · Expo, Reanimated 4, SVG |
+| [Zippy — Delivery](flutter/zippy-delivery) | [Nova — Fintech Wallet](react-native/nova-wallet) | [Glide — Ride-Hailing](swiftui/glide-ride) |
+| :---: | :---: | :---: |
+| <img src="flutter/zippy-delivery/demo.gif" width="240" alt="Zippy delivery app demo" /> | <img src="react-native/nova-wallet/demo.gif" width="240" alt="Nova fintech wallet demo" /> | <img src="swiftui/glide-ride/demo.gif" width="240" alt="Glide ride-hailing app demo" /> |
+| **Flutter** · CustomPainter, Hero, zero packages | **React Native** · Expo, Reanimated 4, SVG | **SwiftUI** · MapKit routes, Canvas, zero packages |
 
 ## Apps
 
@@ -15,8 +15,9 @@ Every app runs on autopilot (it taps and types by itself) so it can be recorded 
 | --- | --- | --- |
 | [Zippy](flutter/zippy-delivery) | Flutter | Animated city map, morphing login button, live tracking along the streets |
 | [Nova](react-native/nova-wallet) | React Native | Particle splash, 3D card flip, self-drawing chart, slide-to-send, confetti |
+| [Glide](swiftui/glide-ride) | SwiftUI | Real MapKit routes, car that follows the streets, fare breakdown, payment sheet, confetti |
 
-More coming: the next one in **SwiftUI** or **Jetpack Compose**.
+More coming: the next one in **Jetpack Compose**.
 
 ## Follow the series
 
